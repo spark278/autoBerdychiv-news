@@ -1,0 +1,8 @@
+[Unit]
+Description=autoBerdychiv-news database backup
+
+[Service]
+Type=oneshot
+User=newsbot
+WorkingDirectory=/opt/newsbot
+ExecStart=/opt/newsbot/.venv/bin/python deploy/backup.py

@@ -1,0 +1,23 @@
+name = "autoberdychiv-report"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+# Every 10 minutes from 05:00 to 07:50 UTC: that covers 08:00-10:00 in Kyiv in winter and in summer.
+# The code itself decides when it's time, so after changing HOUR check that these hours still cover it.
+[triggers]
+crons = ["*/10 5-7 * * *"]
+
+[vars]
+HOUR = "8"
+MINUTE = "0"
+OWNER_ID = "1008161115"  # failures go here, and test posts too
+CHAT_ID = "-1001383957527"  # Автомобільний Бердичів; for a test post to yourself: the OWNER_ID
+
+# The bot token is a secret, not a variable: npx wrangler secret put BOT_TOKEN
+[[kv_namespaces]]
+binding = "STATE"
+id = "a9266dc2c194439ca29dffd9efbca7a0"
+
+# Logs of every run in the dashboard (Observability tab), so a failed morning can be read later
+[observability]
+enabled = true

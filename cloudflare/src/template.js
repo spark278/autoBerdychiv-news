@@ -1,0 +1,4 @@
+// A copy of the report's text from the panel. Change it here and deploy again: the panel's copy stays separate.
+export const REPORT_NAME = "Автомобільний Бердичів";
+
+export const TEMPLATE = "<b>📅Зведення для водіїв на {weather_date}</b>\n\n<b>Дорожні умови</b>\n{road_risks}\n\n<b><a href=\"https://sinoptik.ua/pohoda/berdychiv\">Погода (м. Бердичів)</a></b>\nСтан: {weather}\nТемпература: від {temp_min}° до {temp_max}°\nОпади: {rain_chance}%\nВітер: до {wind} км/год\n\n<b><a href=\"https://24tv.ua/fuel/?city=zhytomyrska\">Середні ціни на пальне станом на {weather_date}</a></b>\nА-95: {a95} грн {a95_day}\nА-95+: {a95_plus} грн {a95_day}\nДизель: {diesel} грн {diesel_day}\nГаз: {gas} грн {gas_day}\n\n<a href=\"https://t.me/Berdychiv_auto\">Припаркува́тись</a> | <a href=\"https://t.me/autoberdychivbot\">Зв'язок з адміністрацією</a>\n<a href=\"https://www.instagram.com/berdychivauto/\">Instagram</a>";

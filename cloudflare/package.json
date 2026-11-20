@@ -1,0 +1,15 @@
+{
+  "name": "autoberdychiv-report",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "4.151.2"
+  },
+  "allowScripts": {
+    "workerd@1.20261019.1": true
+  }
+}

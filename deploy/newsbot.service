@@ -1,0 +1,15 @@
+[Unit]
+Description=autoBerdychiv-news Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=newsbot
+WorkingDirectory=/opt/newsbot
+ExecStart=/opt/newsbot/.venv/bin/python -m app.main
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

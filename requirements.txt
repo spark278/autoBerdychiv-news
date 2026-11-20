@@ -1,0 +1,13 @@
+aiogram>=3.13
+telethon>=1.36
+anthropic
+google-genai
+tzdata
+sqlalchemy[asyncio]>=2.0
+aiosqlite
+pydantic-settings>=2.0
+cryptography
+feedparser
+httpx
+trafilatura
+lxml
